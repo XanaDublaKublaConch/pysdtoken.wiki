@@ -1,7 +1,7 @@
 Welcome to the pysdtoken wiki!
 
 ## Using stoken to generate fake tokens for testing
-The only information here right now is how to use [stoken](https://github.com/cernekee/stoken) to generate fake tokens for dev/test work. Most of don't have admin access to the RSA servers that buy and issue tokens.
+The only information here right now is how to use [stoken](https://github.com/cernekee/stoken) to generate fake tokens for dev/test work. Most of us don't have admin access to the RSA servers that buy and issue tokens.
 
 First, get [stoken](https://github.com/cernekee/stoken) for Linux or Mac. The Windows version apparently hasn't implemented --random, which is needed for the random token data in the fake token. 
 
