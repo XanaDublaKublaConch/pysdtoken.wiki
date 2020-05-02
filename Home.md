@@ -7,7 +7,7 @@ First, get [stoken](https://github.com/cernekee/stoken) for Linux or Mac. The Wi
 
 Follow the instructions to get it compiled and installed. Run _ldconfig _to update your lib searches.
 
-You have to start with a template sdtid. I used the sample tpl.xml from the [stoken](https://github.com/cernekee/stoken) example. My first attempts created tokens that crashed my windows soft token client, so you have to have add more fields in there apparently or it will choke. I made mine similar to what I was given at work and it loaded. I then modified the AddPin setting and it gave me a token that requires a PIN "login" to get to the passcode, which then rotates on screen. The one I use for work has no PIN input, so you just grab the tokencode from the soft token and prepend your PIN to the tokencode when logging in with 2FA.
+You have to start with a template sdtid. I used the sample tpl.xml from the [stoken](https://github.com/cernekee/stoken) example. My first attempts created tokens that crashed my windows soft token client, so you have to have add more fields in there apparently or it will choke. I then modified the AddPin setting and it gave me a token that requires a PIN "login" to get to the passcode, which then rotates on screen. Some soft tokens have no PIN input, so you just grab the tokencode from the soft token and prepend your PIN to the tokencode when logging in with 2FA.
 
 A pinless token template might look like this:
 ```xml
